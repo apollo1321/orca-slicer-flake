@@ -57,7 +57,7 @@
             "-DwxBUILD_PRECOMP=ON"
             "-DwxBUILD_SHARED=OFF"
             "-DBUILD_SHARED_LIBS=OFF"
-            "-DwxBUILD_DEBUG_LEVEL=1"
+            "-DwxBUILD_DEBUG_LEVEL=0"
             "-DwxBUILD_SAMPLES=OFF"
             "-DwxUSE_MEDIACTRL=ON"
             "-DwxUSE_DETECT_SM=OFF"
@@ -147,13 +147,13 @@
             (lib.cmakeBool "SLIC3R_STATIC" false)
             (lib.cmakeBool "SLIC3R_FHS" true)
             (lib.cmakeFeature "TBB_DIR" "${pkgs.onetbb.dev}/lib/cmake/TBB")
-            (lib.cmakeFeature "wxBUILD_DEBUG_LEVEL" "1")
             "-Wno-dev"
             (lib.cmakeFeature "CMAKE_OSX_DEPLOYMENT_TARGET" "14.0")
           ];
 
           NIX_CFLAGS_COMPILE = toString (
             [
+              "-DwxDEBUG_LEVEL=0"
               "-I${pkgs.opencv.out}/include/opencv4"
               "-Wno-error=incompatible-pointer-types"
               "-Wno-unknown-warning-option"
