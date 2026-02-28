@@ -1,0 +1,112 @@
+{
+  "nodes": {
+    "flake-utils": {
+      "inputs": {
+        "systems": "systems"
+      },
+      "locked": {
+        "lastModified": 1731533236,
+        "narHash": "sha256-l0KFg5HjrsfsO/JpG+r7fRrqm12kzFHyUHqHCVpMMbI=",
+        "owner": "numtide",
+        "repo": "flake-utils",
+        "rev": "11707dc2f618dd54ca8739b309ec4fc024de578b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "numtide",
+        "repo": "flake-utils",
+        "type": "github"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1772082373,
+        "narHash": "sha256-wySf8a6hvuqgFdwvvzPPTARBCMLDz7WFAufGkllD1M4=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "26eaeac4e409d7b5a6bf6f90a2a2dc223c78d915",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixpkgs-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "orca-slicer-libnoise-src": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1737896599,
+        "narHash": "sha256-nzvtWsYz4REVcPRpKysOPOYIlMNhfbDHTkyS7PKvY+c=",
+        "owner": "SoftFever",
+        "repo": "Orca-deps-libnoise",
+        "rev": "f25d5331570ae109f0e645cb729ecab155612714",
+        "type": "github"
+      },
+      "original": {
+        "owner": "SoftFever",
+        "repo": "Orca-deps-libnoise",
+        "type": "github"
+      }
+    },
+    "orca-slicer-src": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1772170939,
+        "narHash": "sha256-4m9wzKxy9DCewI2QWMTfp0g1+JWFbKVG2lfpDjILCQw=",
+        "owner": "OrcaSlicer",
+        "repo": "OrcaSlicer",
+        "rev": "2806398e7927a42077d20e564863ea78be3d251f",
+        "type": "github"
+      },
+      "original": {
+        "owner": "OrcaSlicer",
+        "repo": "OrcaSlicer",
+        "type": "github"
+      }
+    },
+    "orca-slicer-wxwidgets-src": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1739807246,
+        "narHash": "sha256-fUqUeForVnNRKyOq1df7Sm3Dpz+tg7+sEk/mKIbRyyw=",
+        "owner": "SoftFever",
+        "repo": "Orca-deps-wxWidgets",
+        "rev": "acdc6db5064274405c323c3823eedf559bbe0474",
+        "type": "github"
+      },
+      "original": {
+        "owner": "SoftFever",
+        "repo": "Orca-deps-wxWidgets",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "flake-utils": "flake-utils",
+        "nixpkgs": "nixpkgs",
+        "orca-slicer-libnoise-src": "orca-slicer-libnoise-src",
+        "orca-slicer-src": "orca-slicer-src",
+        "orca-slicer-wxwidgets-src": "orca-slicer-wxwidgets-src"
+      }
+    },
+    "systems": {
+      "locked": {
+        "lastModified": 1681028828,
+        "narHash": "sha256-Vy1rq5AaRuLzOxct8nz4T6wlgyUR7zLU309k9mBC768=",
+        "owner": "nix-systems",
+        "repo": "default",
+        "rev": "da67096a3b9bf56a91d16901293e51ba5b49a27e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-systems",
+        "repo": "default",
+        "type": "github"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
